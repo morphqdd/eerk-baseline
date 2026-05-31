@@ -16,14 +16,7 @@ mode = "exact"
 
 # --- policy ---
 [policy.repo]
-visibility = "private"          # demo: eerk is public -> drift
-default_branch = "main"         # ok
-allow_merge_commit = false      # demo: eerk default true -> drift
+default_branch = "main"
 
 [policy.security]
 secret_scanning = true
-
-[[policy.label]]
-name = "puzzle"
-[[policy.label]]
-name = "bug"
